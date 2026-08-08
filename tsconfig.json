@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "noEmit": true, "skipLibCheck": true, "strict": true,
+    "module": "esnext", "moduleResolution": "bundler", "target": "es2022",
+    "types": ["node"],
+    "baseUrl": "C:/Users/trots/.bun/install/global/node_modules",
+    "paths": {
+      "@mariozechner/pi-coding-agent": ["@mariozechner/pi-coding-agent/dist/index.d.ts"],
+      "@mariozechner/pi-ai": ["@mariozechner/pi-ai/dist/index.d.ts"],
+      "@sinclair/typebox": ["@sinclair/typebox/build/cjs/index.d.ts"]
+    }
+  },
+  "include": ["extensions/openspec.ts"]
+}
